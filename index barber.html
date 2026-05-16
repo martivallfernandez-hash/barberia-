@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Club Navalha — Membresía Premium de Barbería</title>
+  <meta name="description" content="La membresía de barbería que te da acceso ilimitado, reservas prioritarias y un precio fijo cada mes. Sin sorpresas." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Demo Banner -->
+  <div class="demo-banner">
+    ⚠️ Demo — pagos no reales &nbsp;·&nbsp; <span>Sistema creado por Marti</span>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      Club Navalha
+      <span>Membresía Premium</span>
+    </div>
+    <div class="nav-right">
+      <a href="#como-funciona" class="nav-link">Cómo funciona</a>
+      <a href="#testimonios" class="nav-link">Opiniones</a>
+      <a href="#planes" class="btn-nav">Ver planes</a>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <div class="hero-eyebrow fade-in">Membresía exclusiva</div>
+
+    <h1 class="fade-in fade-in-delay-1">
+      Tu barbería.<br /><em>Sin sorpresas.</em>
+    </h1>
+
+    <p class="hero-sub fade-in fade-in-delay-2">
+      Un precio fijo cada mes. Reservas prioritarias. Los mejores servicios.
+      Olvídate de pagar cada visita y empieza a vivir la experiencia Club Navalha.
+    </p>
+
+    <a href="#planes" class="btn-primary fade-in fade-in-delay-3">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      Elegir mi plan
+    </a>
+
+    <div class="hero-stats fade-in fade-in-delay-4">
+      <div class="stat-item">
+        <div class="stat-number">127</div>
+        <div class="stat-label">Miembros activos</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">4.9★</div>
+        <div class="stat-label">Valoración media</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">0€</div>
+        <div class="stat-label">Cuota de alta</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Plans ── -->
+  <section class="section" id="planes">
+    <div class="section-inner">
+      <div class="plans-header">
+        <div class="section-label fade-in">Planes de membresía</div>
+        <h2 class="section-title fade-in fade-in-delay-1">Elige tu nivel de servicio</h2>
+        <p class="section-sub fade-in fade-in-delay-2">
+          Sin permanencias. Sin letra pequeña. Cancela cuando quieras.
+        </p>
+      </div>
+
+      <div class="plans-grid">
+
+        <!-- Básico -->
+        <div class="plan-card fade-in">
+          <div class="plan-name">Básico</div>
+          <div class="plan-tagline">Para el miembro que cuida su imagen</div>
+          <div class="plan-price">
+            <span class="amount"><span class="currency">€</span>19</span>
+            <span class="period">/mes</span>
+          </div>
+          <div class="plan-divider"></div>
+          <ul class="plan-features">
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              1 corte de pelo al mes
+            </li>
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              Lavado y acondicionado incluido
+            </li>
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              Reserva prioritaria online
+            </li>
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              Producto de acabado incluido
+            </li>
+          </ul>
+          <button class="btn-plan btn-plan-outline" onclick="openModal('Básico', '19')">
+            Empezar con Básico
+          </button>
+          <p class="plan-note">Sin permanencia · Cancela cuando quieras</p>
+        </div>
+
+        <!-- Premium (featured) -->
+        <div class="plan-card featured fade-in fade-in-delay-1">
+          <div class="plan-badge">Más popular</div>
+          <div class="plan-name">Premium</div>
+          <div class="plan-tagline">El favorito de nuestros miembros</div>
+          <div class="plan-price">
+            <span class="amount"><span class="currency">€</span>32</span>
+            <span class="period">/mes</span>
+          </div>
+          <div class="plan-divider"></div>
+          <ul class="plan-features">
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              2 cortes de pelo al mes
+            </li>
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              Lavado y acondicionado incluido
+            </li>
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              Reserva prioritaria online
+            </li>
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              Arreglo de barba mensual
+            </li>
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              Producto de acabado premium
+            </li>
+          </ul>
+          <button class="btn-plan btn-plan-gold" onclick="openModal('Premium', '32')">
+            Empezar con Premium
+          </button>
+          <p class="plan-note">Sin permanencia · Cancela cuando quieras</p>
+        </div>
+
+        <!-- Total -->
+        <div class="plan-card fade-in fade-in-delay-2">
+          <div class="plan-name">Total</div>
+          <div class="plan-tagline">Para quienes no se conforman con menos</div>
+          <div class="plan-price">
+            <span class="amount"><span class="currency">€</span>48</span>
+            <span class="period">/mes</span>
+          </div>
+          <div class="plan-divider"></div>
+          <ul class="plan-features">
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              Cortes ilimitados al mes
+            </li>
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              Todos los servicios incluidos
+            </li>
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              Reserva VIP — hora exacta garantizada
+            </li>
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              Tratamientos capilares premium
+            </li>
+            <li>
+              <span class="check">
+                <svg viewBox="0 0 10 10" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"><polyline points="1.5,5 4,7.5 8.5,2.5"/></svg>
+              </span>
+              Kit de productos mensual
+            </li>
+          </ul>
+          <button class="btn-plan btn-plan-outline" onclick="openModal('Total', '48')">
+            Empezar con Total
+          </button>
+          <p class="plan-note">Sin permanencia · Cancela cuando quieras</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── How it works ── -->
+  <section class="section" id="como-funciona">
+    <div class="section-inner">
+      <div class="ornament fade-in">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line"></div>
+      </div>
+      <div class="section-label fade-in">Así de sencillo</div>
+      <h2 class="section-title fade-in fade-in-delay-1">En tres pasos, listo</h2>
+
+      <div class="steps-grid">
+        <div class="step-item fade-in">
+          <div class="step-number">01</div>
+          <div class="step-title">Elige tu plan</div>
+          <p class="step-desc">
+            Selecciona la membresía que mejor se adapta a tu ritmo. Sin compromiso de permanencia, cambia o cancela en cualquier momento.
+          </p>
+        </div>
+        <div class="step-item fade-in fade-in-delay-1">
+          <div class="step-number">02</div>
+          <div class="step-title">Reserva tu cita</div>
+          <p class="step-desc">
+            Accede al calendario exclusivo para miembros y elige tu hora favorita. Los miembros Premium y Total tienen acceso antes que nadie.
+          </p>
+        </div>
+        <div class="step-item fade-in fade-in-delay-2">
+          <div class="step-number">03</div>
+          <div class="step-title">Ven y disfruta</div>
+          <p class="step-desc">
+            Entra, siéntate y desconecta. Todo está preparado para ti. Sin pagar al salir, sin sorpresas. Solo la mejor experiencia.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Testimonials ── -->
+  <section class="section" id="testimonios">
+    <div class="section-inner">
+      <div class="plans-header">
+        <div class="section-label fade-in">Opiniones reales</div>
+        <h2 class="section-title fade-in fade-in-delay-1">Lo que dicen nuestros miembros</h2>
+        <p class="section-sub fade-in fade-in-delay-2">
+          Más de 127 personas ya tienen su barbería de confianza con precio fijo.
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card fade-in">
+          <div class="t-stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+          <p class="t-text">
+            "Llevo seis meses con el plan Premium y no volvería a pagar por corte. La reserva prioritaria me ha salvado muchas veces. El servicio es impecable."
+          </p>
+          <div class="t-author">
+            <div class="t-avatar">AM</div>
+            <div>
+              <div class="t-name">Alejandro M.</div>
+              <div class="t-plan">Plan Premium · 6 meses</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in fade-in-delay-1">
+          <div class="t-stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+          <p class="t-text">
+            "El plan Total es una pasada. Voy cuando quiero, sin pensar en el precio. Y la atención es otra liga. Te tratan como si fueras el único cliente."
+          </p>
+          <div class="t-author">
+            <div class="t-avatar">DL</div>
+            <div>
+              <div class="t-name">David L.</div>
+              <div class="t-plan">Plan Total · 4 meses</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in fade-in-delay-2">
+          <div class="t-stars">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+          <p class="t-text">
+            "Empecé con Básico pensando que era suficiente. Al mes me pasé a Premium. No me arrepiento. El arreglo de barba ya valía el cambio."
+          </p>
+          <div class="t-author">
+            <div class="t-avatar">JR</div>
+            <div>
+              <div class="t-name">Jorge R.</div>
+              <div class="t-plan">Plan Premium · 3 meses</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          Club Navalha
+          <span>Membresía Premium</span>
+        </div>
+        <p class="footer-desc">
+          La primera membresía de barbería premium de la ciudad. Sin sorpresas, sin esperas. Solo la mejor experiencia, cada vez.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visítanos</h4>
+        <ul>
+          <li>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Calle Gran Vía, 45<br />Madrid, 28013
+          </li>
+          <li>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Lun–Sáb: 9:00 – 20:00<br />Dom: Cerrado
+          </li>
+          <li>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.81a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +34 612 345 678
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Membresía</h4>
+        <ul>
+          <li>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            <a href="#planes">Ver todos los planes</a>
+          </li>
+          <li>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <a href="#como-funciona">Cómo funciona</a>
+          </li>
+          <li>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            hola@clubnavalha.es
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Club Navalha. Todos los derechos reservados.</p>
+      <p class="footer-gold">Sistema de membresía creado por Marti</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp FAB -->
+  <a href="https://wa.me/34612345678" target="_blank" rel="noopener" class="whatsapp-fab" aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Checkout Modal -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal">
+      <button class="btn-close-modal" onclick="closeModal()" aria-label="Cerrar">×</button>
+
+      <div class="modal-header">
+        <div class="modal-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c9a84c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
+        </div>
+        <h3>Activar membresía</h3>
+        <div class="modal-plan-label" id="modal-plan-label">Plan Premium</div>
+      </div>
+
+      <div class="modal-price-row">
+        <span>Total mensual</span>
+        <strong id="modal-price-display">32€/mes</strong>
+      </div>
+
+      <div class="form-field">
+        <label>Nombre completo</label>
+        <input type="text" id="input-name" placeholder="Juan García" autocomplete="name" />
+      </div>
+
+      <div class="form-field">
+        <label>Correo electrónico</label>
+        <input type="email" id="input-email" placeholder="tu@email.com" autocomplete="email" />
+      </div>
+
+      <div class="form-field">
+        <label>Datos de pago</label>
+        <div id="card-element">
+          <!-- Stripe Elements se monta aquí -->
+          <div style="padding:4px 0; color: rgba(200,191,165,0.4); font-size:0.85rem; font-family:'DM Sans',sans-serif; letter-spacing:0.02em;">
+            4242 4242 4242 4242 &nbsp;·&nbsp; 12/28 &nbsp;·&nbsp; 123
+          </div>
+        </div>
+      </div>
+
+      <p class="modal-demo-note">⚠️ Demo — ningún pago real se procesará</p>
+
+      <button class="btn-checkout" id="btn-checkout" onclick="handleCheckout()">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Activar membresía
+      </button>
+
+      <div class="secure-row">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        Pago seguro con Stripe · SSL 256-bit
+      </div>
+    </div>
+  </div>
+
+  <!-- Stripe.js -->
+  <script src="https://js.stripe.com/v3/"></script>
+  <script src="main.js"></script>
+</body>
+</html>
